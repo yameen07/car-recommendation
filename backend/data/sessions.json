@@ -1,0 +1,485 @@
+{
+  "63c51f60-59e2-4cd0-b9cb-c37fea30c383": {
+    "id": "63c51f60-59e2-4cd0-b9cb-c37fea30c383",
+    "state": "RECOMMENDING",
+    "preferences": {
+      "budget": "15 - 20 Lakhs",
+      "usage": "Daily commutes",
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "ownership": null,
+      "fuel_type": null,
+      "model": "Mahindra Thar",
+      "color": "red",
+      "preferred_model": "Mahindra Thar",
+      "model_interest": "Mahindra Thar",
+      "color_preference": "red",
+      "interested_models": [
+        "Mahindra Thar",
+        "Maruti Suzuki Jimny"
+      ],
+      "interested_model": "Kia Sonet",
+      "specific_interests": [
+        "Mahindra Thar",
+        "Maruti Suzuki Jimny",
+        "Kia Sonet"
+      ]
+    },
+    "history": [
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-04T10:44:14.201Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello! I'd be happy to help you find the perfect car. To provide the best recommendations, could you tell me a bit about your budget, how you'll primarily use the car (city vs. highway), your preferred fuel type (petrol, diesel, electric, hybrid), and whether you prefer an automatic or manual transmission?",
+        "timestamp": "2026-02-04T10:44:20.659Z"
+      },
+      {
+        "role": "user",
+        "content": "doi you know my preferencesz",
+        "timestamp": "2026-02-04T10:44:32.725Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I don't have your specific preferences yet! To help you find the right car, could you please share your budget, intended usage (city or highway), preferred fuel type, and transmission preference?",
+        "timestamp": "2026-02-04T10:44:51.501Z"
+      },
+      {
+        "role": "user",
+        "content": "i wat thar in redcolor",
+        "timestamp": "2026-02-04T10:45:18.080Z"
+      },
+      {
+        "role": "assistant",
+        "content": "The Mahindra Thar in Red is a fantastic and iconic choice! To help me confirm if it's the right match for you, or to suggest similar alternatives, could you please share your budget, your primary usage (will you be off-roading or mostly in the city?), and your preference for fuel type and transmission?",
+        "timestamp": "2026-02-04T10:45:33.551Z"
+      },
+      {
+        "role": "user",
+        "content": "this is the rigt choice",
+        "timestamp": "2026-02-04T10:46:46.287Z"
+      },
+      {
+        "role": "assistant",
+        "content": "The Mahindra Thar is a bold and capable vehicle! To help you determine the best variant or see how it stacks up against alternatives, could you please tell me about your budget, whether you'll use it for city commutes or off-roading, and your preference for fuel type and transmission?",
+        "timestamp": "2026-02-04T10:47:10.588Z"
+      },
+      {
+        "role": "user",
+        "content": "unde 15 lakh and for daily commutes",
+        "timestamp": "2026-02-04T10:47:29.098Z"
+      },
+      {
+        "role": "assistant",
+        "content": "A budget of under 15 lakh is perfect for the Mahindra Thar RWD variants, which are well-suited for daily driving. To help me narrow down the best version for you, could you please tell me if you prefer a petrol or diesel engine, and whether you'd like a manual or an automatic transmission?",
+        "timestamp": "2026-02-04T10:47:41.824Z"
+      },
+      {
+        "role": "user",
+        "content": "petrol manual",
+        "timestamp": "2026-02-04T10:48:00.521Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Based on your requirements for a petrol manual vehicle under 15 lakh suitable for daily commutes, and your specific interest in the Mahindra Thar, I have selected the best options that match your needs. Here are my recommendations for you.",
+        "timestamp": "2026-02-04T10:48:19.321Z"
+      },
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T11:45:32.460Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello again! Since you've provided all your preferences, I've put together a list of the best petrol manual cars under 15 lakh that are well-suited for daily commutes, including the Mahindra Thar and some excellent alternatives.",
+        "timestamp": "2026-02-05T11:45:58.992Z"
+      },
+      {
+        "role": "user",
+        "content": "Maruti Suzuki Jimny",
+        "timestamp": "2026-02-05T11:46:32.768Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Both the Mahindra Thar and the Maruti Suzuki Jimny are excellent choices for a petrol manual SUV under 15 lakh. While the Thar offers a more rugged presence, the Jimny is often praised for its better maneuverability in daily city commutes. I have curated the best variants for you to consider.",
+        "timestamp": "2026-02-05T11:46:53.373Z"
+      },
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T11:50:19.527Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello! Since we have finalized your requirements for a petrol manual vehicle under 15 lakh for daily commutes, I have prepared a comparison of the best variants of the Mahindra Thar and the Maruti Suzuki Jimny for you.",
+        "timestamp": "2026-02-05T11:50:43.472Z"
+      },
+      {
+        "role": "user",
+        "content": "i want new suggestions",
+        "timestamp": "2026-02-05T11:53:24.060Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I understand you're looking for fresh options! Since you need a petrol manual car under 15 lakh for daily commutes, I've selected some excellent alternatives that offer better city comfort, features, and fuel efficiency than the rugged off-roaders we discussed earlier.",
+        "timestamp": "2026-02-05T11:53:46.441Z"
+      },
+      {
+        "role": "user",
+        "content": "Kia Sonet",
+        "timestamp": "2026-02-05T11:54:13.595Z"
+      },
+      {
+        "role": "assistant",
+        "content": "The Kia Sonet is a fantastic choice for city driving, known for its feature-rich cabin and refined petrol engine. Based on your preference for a manual transmission and a 15 lakh budget, I have selected the best variants for you, along with some comparable alternatives that excel in daily commutes.",
+        "timestamp": "2026-02-05T11:54:33.339Z"
+      },
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T12:01:54.118Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm having trouble connecting to Gemini (Beta). Please try again.",
+        "timestamp": "2026-02-05T12:01:56.417Z"
+      },
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T12:02:37.720Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm having trouble connecting to Gemini (Beta). Please try again.",
+        "timestamp": "2026-02-05T12:02:39.972Z"
+      },
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T12:06:24.639Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm having trouble connecting to Gemini (Beta). Please try again.",
+        "timestamp": "2026-02-05T12:06:27.137Z"
+      },
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T12:19:46.928Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm having trouble connecting to Gemini (Beta). Please try again.",
+        "timestamp": "2026-02-05T12:19:49.217Z"
+      },
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T12:49:24.593Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm having trouble connecting to Gemini (Beta). Please try again.",
+        "timestamp": "2026-02-05T12:49:26.888Z"
+      },
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T12:52:05.812Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm having trouble connecting to Gemini (Beta). Please try again.",
+        "timestamp": "2026-02-05T12:52:08.184Z"
+      },
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T12:54:32.249Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello! It's great to have you back. Based on your preference for a petrol manual car under 15 Lakhs for daily commutes, I have selected the best variants of the models we discussed, along with a few more suitable options that prioritize comfort and efficiency in the city.",
+        "timestamp": "2026-02-05T12:55:18.417Z"
+      },
+      {
+        "role": "user",
+        "content": "Change Budget",
+        "timestamp": "2026-02-05T12:55:40.893Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Sure, let's update your budget. What is the new price range you are looking at for your car? This will help me suggest the best petrol manual options for your daily commutes.",
+        "timestamp": "2026-02-05T12:55:48.436Z"
+      },
+      {
+        "role": "user",
+        "content": "15 - 20 Lakhs",
+        "timestamp": "2026-02-05T12:55:51.680Z"
+      },
+      {
+        "role": "assistant",
+        "content": "With your updated budget of 15 - 20 Lakhs, you now have access to a more premium segment of vehicles. For a petrol manual car focused on daily commutes, I have selected several options that offer better cabin space, advanced safety features, and superior ride comfort compared to the sub-compact segment. Here are the best recommendations that fit your new criteria.",
+        "timestamp": "2026-02-05T12:56:28.034Z"
+      }
+    ]
+  },
+  "8d5aef54-22e6-4953-b37c-316ae23ac7c9": {
+    "id": "8d5aef54-22e6-4953-b37c-316ae23ac7c9",
+    "state": "COLLECTING_REQUIREMENTS",
+    "preferences": {},
+    "history": [
+      {
+        "role": "user",
+        "content": "Hi, I want to buy a car.",
+        "timestamp": "2026-02-05T11:42:34.530Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm thinking...",
+        "timestamp": "2026-02-05T11:42:46.698Z"
+      },
+      {
+        "role": "user",
+        "content": "Budget is 15 Lakhs",
+        "timestamp": "2026-02-05T11:42:46.700Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm thinking...",
+        "timestamp": "2026-02-05T11:42:54.634Z"
+      }
+    ]
+  },
+  "fbd76145-d46d-4695-afb3-80c2483e40df": {
+    "id": "fbd76145-d46d-4695-afb3-80c2483e40df",
+    "state": "COLLECTING_REQUIREMENTS",
+    "preferences": {
+      "budget": "15 Lakhs",
+      "usage": null,
+      "fuel": null,
+      "transmission": null,
+      "ownership": null,
+      "body_style": null
+    },
+    "history": [
+      {
+        "role": "user",
+        "content": "Hi, I want to buy a car.",
+        "timestamp": "2026-02-05T11:43:28.911Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello! I'd be happy to help you find the perfect car. To get started, could you tell me a bit about your budget and how you plan to use the vehicle (for example, daily city commuting or frequent highway trips)?",
+        "timestamp": "2026-02-05T11:43:44.391Z"
+      },
+      {
+        "role": "user",
+        "content": "Budget is 15 Lakhs",
+        "timestamp": "2026-02-05T11:43:44.394Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Great! A budget of 15 Lakhs offers many excellent choices. To help me narrow it down, how will you primarily use the car? Also, do you have a preference for fuel type and whether you want a manual or automatic transmission?",
+        "timestamp": "2026-02-05T11:43:52.486Z"
+      }
+    ]
+  },
+  "44fb6c35-d8f0-41ad-a1ec-8bb19e7f2e28": {
+    "id": "44fb6c35-d8f0-41ad-a1ec-8bb19e7f2e28",
+    "state": "COLLECTING_REQUIREMENTS",
+    "preferences": {
+      "budget": "$50,000 - $80,000",
+      "usage": "Family/Road Trips",
+      "fuel_type": null,
+      "transmission": "Manual",
+      "ownership": "New",
+      "fuel": "Hybrid/EV"
+    },
+    "history": [
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T11:54:57.626Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello! I'm your Car Recommendation Assistant. To help you find the perfect vehicle, I'll need to understand your needs. To start, what is your approximate budget and what will be the primary use for the car?",
+        "timestamp": "2026-02-05T11:55:04.330Z"
+      },
+      {
+        "role": "user",
+        "content": "Family/Road Trips",
+        "timestamp": "2026-02-05T11:55:19.195Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Road trips with the family sounds like fun! To help me find the right size and type of vehicle, could you let me know your approximate budget? Also, do you have a preference for fuel type or whether you'd like a manual or automatic transmission?",
+        "timestamp": "2026-02-05T11:55:29.643Z"
+      },
+      {
+        "role": "user",
+        "content": "Hybrid/EV",
+        "timestamp": "2026-02-05T11:55:32.904Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Choosing a Hybrid or EV is a smart move for long-term efficiency! To help me narrow down the best options for your family road trips, could you share your approximate budget range? Also, do you have a preference for automatic or manual transmission, and are you looking for a new or used vehicle?",
+        "timestamp": "2026-02-05T11:55:40.739Z"
+      },
+      {
+        "role": "user",
+        "content": "Manual",
+        "timestamp": "2026-02-05T11:55:46.545Z"
+      },
+      {
+        "role": "assistant",
+        "content": "A manual Hybrid or EV for family road trips is a very specific and interesting choice! To help me find the best matches for you, could you please tell me your approximate budget range and if you are looking for a brand new or a used car?",
+        "timestamp": "2026-02-05T11:55:54.523Z"
+      },
+      {
+        "role": "user",
+        "content": "New Car",
+        "timestamp": "2026-02-05T11:56:01.903Z"
+      },
+      {
+        "role": "assistant",
+        "content": "We're almost there! To give you the best recommendations for a new manual Hybrid or EV suited for family road trips, I just need to know your approximate budget range.",
+        "timestamp": "2026-02-05T11:56:09.581Z"
+      },
+      {
+        "role": "user",
+        "content": "$50,000 - $80,000",
+        "timestamp": "2026-02-05T11:56:16.229Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Thank you for those details! I have analyzed the market for new vehicles between $50,000 and $80,000. While finding a manual transmission in a hybrid or EV is a unique challenge in the current market, I have identified the best family-friendly options that align with your preferences for efficiency and road-trip comfort. Here are my top recommendations:",
+        "timestamp": "2026-02-05T11:56:49.979Z"
+      },
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T12:01:12.242Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm having trouble connecting to Gemini (Beta). Please try again.",
+        "timestamp": "2026-02-05T12:01:14.118Z"
+      }
+    ]
+  },
+  "0029c447-2b71-4fd8-ad8f-b3128f52365f": {
+    "id": "0029c447-2b71-4fd8-ad8f-b3128f52365f",
+    "state": "COLLECTING_REQUIREMENTS",
+    "preferences": {},
+    "history": [
+      {
+        "role": "user",
+        "content": "I want a SUV under 20 Lakhs for highway. Diesel Automatic.",
+        "timestamp": "2026-02-05T12:00:36.445Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm having trouble connecting to Gemini (Beta). Please try again.",
+        "timestamp": "2026-02-05T12:00:38.815Z"
+      },
+      {
+        "role": "user",
+        "content": "This is for family of 4. Low maintenance.",
+        "timestamp": "2026-02-05T12:00:38.818Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm having trouble connecting to Gemini (Beta). Please try again.",
+        "timestamp": "2026-02-05T12:00:41.065Z"
+      }
+    ]
+  },
+  "7e105765-f03c-4148-b272-ef3afcbaaa46": {
+    "id": "7e105765-f03c-4148-b272-ef3afcbaaa46",
+    "state": "COLLECTING_REQUIREMENTS",
+    "preferences": {},
+    "history": [
+      {
+        "role": "user",
+        "content": "I want a SUV under 20 Lakhs for highway. Diesel Automatic.",
+        "timestamp": "2026-02-05T12:01:13.294Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm having trouble connecting to Gemini (Beta). Please try again.",
+        "timestamp": "2026-02-05T12:01:15.003Z"
+      },
+      {
+        "role": "user",
+        "content": "This is for family of 4. Low maintenance.",
+        "timestamp": "2026-02-05T12:01:15.005Z"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm having trouble connecting to Gemini (Beta). Please try again.",
+        "timestamp": "2026-02-05T12:01:16.935Z"
+      }
+    ]
+  },
+  "bc15306a-2a1b-4f79-a148-78dcefe4d535": {
+    "id": "bc15306a-2a1b-4f79-a148-78dcefe4d535",
+    "state": "COLLECTING_REQUIREMENTS",
+    "preferences": {
+      "budget": "10-20 Lakhs",
+      "usage": null,
+      "fuel_type": null,
+      "transmission": null,
+      "body_style": null,
+      "fuel": "Diesel",
+      "bodyType": null
+    },
+    "history": [
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T13:03:35.460Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello! I'm your Indian Car Recommendation Consultant. To help you find the perfect vehicle, could you tell me your approximate budget and whether you'll be using the car mostly for city commutes or highway trips?",
+        "timestamp": "2026-02-05T13:03:59.749Z"
+      },
+      {
+        "role": "user",
+        "content": "10-20 Lakhs",
+        "timestamp": "2026-02-05T13:04:12.904Z"
+      },
+      {
+        "role": "assistant",
+        "content": "That's a solid budget range covering some of the most popular cars in India. To help me narrow down the best choices for you, could you tell me if your driving will be mostly in the city or on highways? Also, do you prefer a specific fuel type or an automatic transmission?",
+        "timestamp": "2026-02-05T13:04:33.965Z"
+      },
+      {
+        "role": "user",
+        "content": "Diesel",
+        "timestamp": "2026-02-05T13:05:01.117Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Diesel engines are a great choice for high-mileage users in India. To give you the best advice, could you tell me if your driving will be primarily in the city or on highways? Also, do you prefer a Manual or an Automatic transmission?",
+        "timestamp": "2026-02-05T13:05:22.137Z"
+      },
+      {
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-02-05T13:13:43.537Z"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello again! I've noted your preference for a Diesel vehicle in the ₹10-20 Lakhs range. To provide the best recommendations, could you let me know if your driving will be mostly in the city or on highways, and if you prefer a Manual or an Automatic gearbox?",
+        "timestamp": "2026-02-05T13:13:51.095Z"
+      }
+    ]
+  }
+}
